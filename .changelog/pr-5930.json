@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "Use repository context in Quick Chat on Kubernetes, including when Local and Worktree execution are disabled."
-}

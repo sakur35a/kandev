@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "Stop or delete an agent session reliably when cleanup finishes late, with clear Retry and Refresh recovery on desktop and phone."
-}

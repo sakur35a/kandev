@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "Keep downstream tasks with unfinished dependencies from starting early after feeder promotion."
-}

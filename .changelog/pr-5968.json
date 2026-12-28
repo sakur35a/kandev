@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "See the correct status when a task has several linked pull requests, with each pull request's conflict and check details kept distinct."
-}

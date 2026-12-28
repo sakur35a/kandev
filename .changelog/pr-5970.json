@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "PostgreSQL-backed Office workspaces now persist and refresh bundled skills."
-}

@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "Your original instruction now stays saved during automatic fallback, and its blocked warning clears only after the successor accepts it."
-}

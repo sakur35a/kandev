@@ -1,4 +1,0 @@
-{
-  "schemaVersion": 2,
-  "summary": "Messages sent while changing models now reach the new agent with their attachments, including when Kandev reuses a Kubernetes workload."
-}
